@@ -1,0 +1,20 @@
+{
+   "Container": "basic",
+   "Services": [],
+   "Modules": [
+      {
+         "sUrl": "map.wasm"
+      }
+   ],
+   "Data": {
+      "Scene": {
+         "Head": {
+            "Self": "P-?"
+         },
+         "Name": "Cube",
+         "Resource": {
+            "sReference": "test.glb"
+         }
+      }
+   }
+}
