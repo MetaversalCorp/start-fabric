@@ -51,13 +51,13 @@
          "Name": "Root",
          "aChildren": [
             {
-               "comment": "The cube. Resource.sReference is the model address, here a path next to this file. Ship one self-contained .glb. A .gltf that points at a separate .bin will not resolve, and the string is capped at 127 characters. Omit Transform for origin, unrotated, scale 1. Bound.Max is [width, depth, height] in metres. A physical node with no model, or a model that fails to load, draws a box of that size standing on the node's z = 0 plane.",
+               "comment": "The helmet. Resource.sReference is the model address, here a path next to this file. Ship one self-contained .glb. A .gltf that points at a separate .bin will not resolve, and the string is capped at 127 characters. Omit Transform for origin, unrotated, scale 1. Bound.Max is [width, depth, height] in metres. A physical node with no model, or a model that fails to load, draws a box of that size standing on the node's z = 0 plane.",
                "Head": {
                   "Self": "P-1"
                },
                "Name": "Test",
                "Resource": {
-                  "sReference": "cube111.glb"
+                  "sReference": "DamagedHelmet.glb"
                },
                "Transform": {
                   "Position": [
