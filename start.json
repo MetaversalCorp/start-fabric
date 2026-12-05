@@ -34,8 +34,8 @@
    "Data": {
       "comment": "Read-only bag for modules. map.wasm reads one path inside it, Scene. Anything else added here is left alone.",
       "Scene": {
-         "comment": "This object is the root and the whole tree. Children go in aChildren. Nesting is the parent link; there is no Parent field. Head.Self is a class letter, a hyphen, and an index, and every id in the tree must be unique. R draws nothing and moves everything under it. P draws a GLB, or a coloured box from Bound when the model is missing. T draws only if it has a model. C is celestial, L is a light. N (a panel) is created from code, not from this file. An index of ? (for example P-?) lets the host assign the next free number. Name is a label and does not affect rendering.",
-         "Head": { "Self": "R-0" },
+         "comment": "This object is the root and the whole tree. Children go in aChildren. Nesting is the parent link; there is no Parent field. Head.Self is a class letter, a hyphen, and an index, and every id in the tree must be unique. The index must not be 0: 0 is null, the host refuses to create the node, Node_Map fails, and the screen stays empty. Use ? (R-?) and the host assigns the next free index, or start at 1. R draws nothing and moves everything under it. P draws a GLB, or a coloured box from Bound when the model is missing. T draws only if it has a model. C is celestial, L is a light. N (a panel) is created from code, not from this file. Name is a label and does not affect rendering.",
+         "Head": { "Self": "R-?" },
          "Name": "Root",
          "aChildren": [
             {
