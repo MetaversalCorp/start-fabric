@@ -13,7 +13,7 @@
          },
          "Name": "Cube",
          "Resource": {
-            "sReference": "test.glb"
+            "sReference": "cube111.glb"
          }
       }
    }
