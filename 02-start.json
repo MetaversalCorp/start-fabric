@@ -1,9 +1,7 @@
 {
-   "comment": "Smallest map-managed fabric: one module, one model. Serve this folder over HTTPS and open start.json in a Sneeze host (Artemis). The host runs map.wasm, which builds Data.Scene. Paths are relative to this file, so map.wasm and test.glb stay beside it. The host parser rejects // comments and ignores keys it does not know, so each note is a \"comment\" string. World frame: right-handed, Z-up, metres. +X east, +Y north, +Z up. Container is this fabric's runtime name; fabrics that share one share network, storage, cache, and console. Services is a name-keyed object of outside connections (a live map, and so on). {} means none. It must be an object; an array is not looked up.",
-
+   "comment": "Smallest map-managed fabric: one module, one model. Serve this folder over HTTPS and open 02-start.json in a Sneeze host (Artemis). The host runs map.wasm, which builds Data.Scene. Paths are relative to this file, so map.wasm and test.glb stay beside it. The host parser rejects // comments and ignores keys it does not know, so each note is a \"comment\" string. World frame: right-handed, Z-up, metres. +X east, +Y north, +Z up. Container is this fabric's runtime name; fabrics that share one share network, storage, cache, and console. Services is a name-keyed object of outside connections (a live map, and so on). {} means none. It must be an object; an array is not looked up.",
    "Container": "minscene",
    "Services": {},
-
    "Modules": [
       {
          "comment": "The only program this fabric runs. map.wasm holds no scene of its own: on open it asks the host to read Data.Scene and build that tree. With no module, the JSON loads and nothing appears. sUrl is fetched relative to this file. sHash is sha256- plus the lowercase SHA-256 of that exact file. This copy is the module named by https://cdn.rp1.com/fabric/dfw2c.msf.json. Leave sHash empty to skip the check. Replace the bytes and the hash must change too, or the load is rejected.",
@@ -11,14 +9,22 @@
          "sHash": "sha256-a7b9b03a6bf7e88a3cd3dd65fff6dae263f7c8ad61864dbd6aedcadfbcf66718"
       }
    ],
-
    "Primary": {
       "comment": "Camera, sky, and the two global lights. Only the fabric you opened reads this; a fabric placed inside another cannot move the camera or repaint the sky. rgbBackground is RRGGBB (a leading 0x or # is also accepted). Setting Ambient or Directional replaces the host's soft fill. Omit Primary, or leave both lights out, and that fill stays: the model is visible, but flat. Ambient is light from every direction, so keep fBrightness low. Directional is one sun: parallel rays, no position. Its Rotation aims the direction the light travels, starting from +X at [0, 0, 0, 1]. [0, 0.4226, 0, 0.9063] is +50 degrees about +Y, so the light travels forward (+X) and down (-Z).",
       "rgbBackground": "1C2430",
       "Camera": {
          "comment": "Where the eye starts. Position is metres [x, y, z]. Rotation is a quaternion [x, y, z, w]. [0, 0, 0, 1] looks level along +X, up toward +Z, so an eye on the negative X axis looks at the origin.",
-         "Position": [-4, 0, 1.2],
-         "Rotation": [0, 0, 0, 1]
+         "Position": [
+            -4,
+            0,
+            1.2
+         ],
+         "Rotation": [
+            0,
+            0,
+            0,
+            1
+         ]
       },
       "Ambient": {
          "fBrightness": 0.35,
@@ -27,28 +33,57 @@
       "Directional": {
          "fBrightness": 0.9,
          "fColor": "FFF4E0",
-         "Rotation": [0, 0.4226, 0, 0.9063]
+         "Rotation": [
+            0,
+            0.4226,
+            0,
+            0.9063
+         ]
       }
    },
-
    "Data": {
       "comment": "Read-only bag for modules. map.wasm reads one path inside it, Scene. Anything else added here is left alone.",
       "Scene": {
          "comment": "This object is the root and the whole tree. Children go in aChildren. Nesting is the parent link; there is no Parent field. Head.Self is a class letter, a hyphen, and an index, and every id in the tree must be unique. The index must not be 0: 0 is null, the host refuses to create the node, Node_Map fails, and the screen stays empty. Use ? (R-?) and the host assigns the next free index, or start at 1. R draws nothing and moves everything under it. P draws a GLB, or a coloured box from Bound when the model is missing. T draws only if it has a model. C is celestial, L is a light. N (a panel) is created from code, not from this file. Name is a label and does not affect rendering.",
-         "Head": { "Self": "R-?" },
+         "Head": {
+            "Self": "R-?"
+         },
          "Name": "Root",
          "aChildren": [
             {
                "comment": "The cube. Resource.sReference is the model address, here a path next to this file. Ship one self-contained .glb. A .gltf that points at a separate .bin will not resolve, and the string is capped at 127 characters. Omit Transform for origin, unrotated, scale 1. Bound.Max is [width, depth, height] in metres. A physical node with no model, or a model that fails to load, draws a box of that size standing on the node's z = 0 plane.",
-               "Head": { "Self": "P-1" },
-               "Name": "Test",
-               "Resource": { "sReference": "test.glb" },
-               "Transform": {
-                  "Position": [0, 0, 0],
-                  "Rotation": [0, 0, 0, 1],
-                  "Scale": [1, 1, 1]
+               "Head": {
+                  "Self": "P-1"
                },
-               "Bound": { "Max": [1, 1, 1] }
+               "Name": "Test",
+               "Resource": {
+                  "sReference": "cube111.glb"
+               },
+               "Transform": {
+                  "Position": [
+                     0,
+                     0,
+                     0
+                  ],
+                  "Rotation": [
+                     0,
+                     0,
+                     0,
+                     1
+                  ],
+                  "Scale": [
+                     1,
+                     1,
+                     1
+                  ]
+               },
+               "Bound": {
+                  "Max": [
+                     1,
+                     1,
+                     1
+                  ]
+               }
             }
          ]
       }
