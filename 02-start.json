@@ -1,11 +1,11 @@
 {
-   "comment": "Smallest map-managed fabric: one module, one model. Serve this folder over HTTPS and open 02-start.json in a Sneeze host (Artemis). The host runs map.wasm, which builds Data.Scene. Paths are relative to this file, so map.wasm and test.glb stay beside it. The host parser rejects // comments and ignores keys it does not know, so each note is a \"comment\" string. World frame: right-handed, Z-up, metres. +X east, +Y north, +Z up. Container is this fabric's runtime name; fabrics that share one share network, storage, cache, and console. Services is a name-keyed object of outside connections (a live map, and so on). {} means none. It must be an object; an array is not looked up.",
+   "comment": "Smallest map-managed fabric: one module, one model. Serve this folder over HTTPS and open 02-start.json in a Sneeze host (Artemis). The host runs map.wasm, which builds Data.Scene. Paths are relative to this file, so the module is modules/map.wasm and the model is assets/DamagedHelmet.glb. The host parser rejects // comments and ignores keys it does not know, so each note is a \"comment\" string. World frame: right-handed, Z-up, metres. +X east, +Y north, +Z up. Container is this fabric's runtime name; fabrics that share one share network, storage, cache, and console. Services is a name-keyed object of outside connections (a live map, and so on). {} means none. It must be an object; an array is not looked up.",
    "Container": "minscene",
    "Services": {},
    "Modules": [
       {
          "comment": "The only program this fabric runs. map.wasm holds no scene of its own: on open it asks the host to read Data.Scene and build that tree. With no module, the JSON loads and nothing appears. sUrl is fetched relative to this file. sHash is sha256- plus the lowercase SHA-256 of that exact file. This copy is the module named by https://cdn.rp1.com/fabric/dfw2c.msf.json. Leave sHash empty to skip the check. Replace the bytes and the hash must change too, or the load is rejected.",
-         "sUrl": "map.wasm",
+         "sUrl": "modules/map.wasm",
          "sHash": "sha256-a7b9b03a6bf7e88a3cd3dd65fff6dae263f7c8ad61864dbd6aedcadfbcf66718"
       }
    ],
@@ -51,13 +51,13 @@
          "Name": "Root",
          "aChildren": [
             {
-               "comment": "The helmet. Resource.sReference is the model address, here a path next to this file. Ship one self-contained .glb. A .gltf that points at a separate .bin will not resolve, and the string is capped at 127 characters. Omit Transform for origin, unrotated, scale 1. Bound.Max is [width, depth, height] in metres. A physical node with no model, or a model that fails to load, draws a box of that size standing on the node's z = 0 plane.",
+               "comment": "The helmet. Resource.sReference is the model address, here assets/DamagedHelmet.glb. Ship one self-contained .glb. A .gltf that points at a separate .bin will not resolve, and the string is capped at 127 characters. Omit Transform for origin, unrotated, scale 1. Bound.Max is [width, depth, height] in metres. A physical node with no model, or a model that fails to load, draws a box of that size standing on the node's z = 0 plane.",
                "Head": {
                   "Self": "P-1"
                },
                "Name": "Test",
                "Resource": {
-                  "sReference": "DamagedHelmet.glb"
+                  "sReference": "assets/DamagedHelmet.glb"
                },
                "Transform": {
                   "Position": [

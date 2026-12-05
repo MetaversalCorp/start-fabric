@@ -3,7 +3,7 @@
    "Services": [],
    "Modules": [
       {
-         "sUrl": "map.wasm"
+         "sUrl": "modules/map.wasm"
       }
    ],
    "Data": {
@@ -13,7 +13,7 @@
          },
          "Name": "Cube",
          "Resource": {
-            "sReference": "cube111.glb"
+            "sReference": "assets/cube111.glb"
          }
       }
    }
