@@ -17,7 +17,7 @@
          "Position": [
             -4,
             0,
-            1.2
+            1.25
          ],
          "Rotation": [
             0,
@@ -37,7 +37,7 @@
             0,
             0.4226,
             0,
-            0.9063
+            1.29063
          ]
       }
    },
@@ -83,9 +83,109 @@
                      1,
                      1
                   ]
+               },
+               "aChildren": []
+            },
+            {
+               "Head": {
+                  "Self": "P-2"
+               },
+               "Name": "cube111",
+               "Resource": {
+                  "sReference": "assets/cube111.glb"
+               },
+               "Transform": {
+                  "Position": [
+                     2,
+                     0,
+                     0
+                  ],
+                  "Rotation": [
+                     0,
+                     0,
+                     0,
+                     1
+                  ],
+                  "Scale": [
+                     1,
+                     1,
+                     1
+                  ]
+               }
+            },
+            {
+               "Head": {
+                  "Self": "P-3"
+               },
+               "Name": "cube111",
+               "Resource": {
+                  "sReference": "assets/cube111.glb"
+               },
+               "Transform": {
+                  "Position": [
+                     0,
+                     2,
+                     0
+                  ],
+                  "Rotation": [
+                     0,
+                     0,
+                     0,
+                     1
+                  ],
+                  "Scale": [
+                     0.5,
+                     0.5,
+                     0.5
+                  ]
+               }
+            },
+            {
+               "Head": {
+                  "Self": "P-4"
+               },
+               "Name": "cube111",
+               "Resource": {
+                  "sReference": "assets/cube111.glb"
+               },
+               "Transform": {
+                  "Position": [
+                     0,
+                     0,
+                     2
+                  ],
+                  "Rotation": [
+                     0,
+                     0,
+                     0,
+                     1
+                  ],
+                  "Scale": [
+                     0.15,
+                     0.15,
+                     0.15
+                  ]
                }
             }
-         ]
+         ],
+         "Transform": {
+            "Position": [
+               0,
+               0,
+               0
+            ],
+            "Rotation": [
+               0,
+               0,
+               0,
+               1
+            ],
+            "Scale": [
+               1,
+               1,
+               1
+            ]
+         }
       }
    }
 }
