@@ -1,4 +1,4 @@
-**Before you start, fork the [yinchy/start-fabric](https://github.com/yinchy/start-fabric) repository to your own GitHub account.** Every step below uses your fork, so replace `<your-github-id>` with your GitHub username.
+**Before you start, fork the [MetaversalCorp/start-fabric](https://github.com/MetaversalCorp/start-fabric) repository to your own GitHub account.** Every step below uses your fork, so replace `<your-github-id>` with your GitHub username.
 
 Two sites are involved. GitHub issues the token, and Cloudflare stores it for the Worker. The Worker code that sends the JSON to GitHub still has to be in the repo; these steps only give that code permission to commit.
 
