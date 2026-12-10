@@ -25,3 +25,5 @@ Two sites are involved. GitHub issues the token, and Cloudflare stores it for th
 4. Open that Worker, then **Settings**, then **Variables and Secrets**. Add a secret named `GITHUB_TOKEN` and paste the token. This is the value the running Worker reads when the page saves. The token under **Settings**, then **Build** is Cloudflare's own deploy credential, and the Worker cannot use it to commit.
 
 After the secret is saved, a save from the web app can commit the JSON to `main`. That commit triggers the same Cloudflare deploy as a normal push. When the expiration date arrives, repeat the GitHub step and replace the secret.
+
+Once setup is done, see [using-the-editor.md](using-the-editor.md) to start editing.
