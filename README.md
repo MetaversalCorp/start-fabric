@@ -19,3 +19,7 @@ The Scene Maker is a web editor for changing the fabric JSON files visually. It 
 1. **Sign up for Cloudflare:** create a free account at [dash.cloudflare.com/sign-up](https://dash.cloudflare.com/sign-up) and verify your email.
 2. **Set up the Scene Maker:** follow [editor-setup.md](editor-setup.md) to create a GitHub token, deploy the Worker, and store the token as a secret.
 3. **Start editing:** see [using-the-editor.md](using-the-editor.md) for quickstart steps and a sample save.
+
+## Adding your own assets
+
+Upload your own 3D models to the [assets](assets) folder of this repository to have them listed in the Scene Maker. GLB files are currently supported.
