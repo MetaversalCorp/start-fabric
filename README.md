@@ -22,4 +22,10 @@ The Scene Maker is a web editor for changing the fabric JSON files visually. It 
 
 ## Adding your own assets
 
-Upload your own 3D models to the [assets](assets) folder of this repository to have them listed in the Scene Maker. GLB files are currently supported.
+Upload your own 3D models to the [assets](assets) folder of this repository to have them listed in the Scene Maker.
+GLB files are currently supported.
+
+On the assets listing page, click "Add file" then "Upload files" to upload your files.
+<img width="1438" height="491" alt="AdobeExpressPhotos_4e38839939bd4043991469dbd9de4625_Edited" src="https://github.com/user-attachments/assets/5dca30ef-9a17-4b3f-82eb-3836e58ed454" />
+
+
