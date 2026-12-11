@@ -14,11 +14,11 @@ Two sites are involved. GitHub issues the token, and Cloudflare stores it for th
 
 5. Under **Permissions**, set **Contents** to **Read and write**. Leave the other permissions unset.
 
-6. Click **Generate token** and copy the value. GitHub shows it only once.
+6. Click **Generate token** and copy the value. **GitHub shows it only once**. This is the `GITHUB_TOKEN`
 
 **On [dash.cloudflare.com](http://dash.cloudflare.com), connect the repo and store the token**
 
-1. Sign in at [[dash.cloudflare.com](http://dash.cloudflare.com)]([https://dash.cloudflare.com](https://dash.cloudflare.com)).
+1. Sign in at [https://dash.cloudflare.com](https://dash.cloudflare.com).
 
 2. Go to **Workers & Pages**, then **Create**, and import the `<your-github-id>/start-fabric` fork. GitHub will ask you to install and authorize the **Cloudflare Workers & Pages** app on your account. Limit it to this repository.
 
