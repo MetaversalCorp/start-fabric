@@ -8,9 +8,5 @@
     "directory": ".",
     "binding": "ASSETS",
     "run_worker_first": ["/api/*"]
-  },
-  "vars": {
-    "GITHUB_REPO": "yinchy/start-fabric",
-    "GITHUB_BRANCH": "scenemaker"
   }
 }
