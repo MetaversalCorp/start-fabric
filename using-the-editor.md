@@ -5,10 +5,16 @@ Quickstart for editing a fabric in the Scene Maker. Set it up first with [editor
 ## Quickstart
 
 1. **Open the editor.** Go to your deployed Worker's URL (for example `https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev/editor/`).
-2. **Pick a file.** Choose a fabric JSON file such as `02-start.json` from the file list and click **Load**. Click **New** to start from a blank fabric.
+2. **Pick a file.** Choose a fabric JSON file such as `02-start.json` from the file list and click **Load**.
 3. **Select an object.** Click it in the 3D view or in the scene tree. Its values appear in the **JSON** and **Properties** panels.
-4. **Change it.** Use **Move**, **Rotate**, or **Scale** to manipulate the selected object in the view, or edit values in the panels. **Snap** controls grid snapping. **Undo** and **Redo** step through changes.
-5. **Save.** Click **Save** to overwrite the loaded file, or **Save As...** to write a new file.
+4. **Edit the scene**
+    1. Use **Move**, **Rotate**, or **Scale** to manipulate the selected object in the view, or
+    2. Edit values in the **JSON** or **Properties** panels. 
+    3. **Snap** controls grid snapping.
+    4. **Undo** and **Redo** step through changes.
+5. **Save the changes**
+   1. Click **Save** to overwrite the loaded file, or
+   2. **Save As...** to write a new file.
 
 ## Sample save
 
