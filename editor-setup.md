@@ -24,8 +24,12 @@ Two sites are involved. GitHub issues the token, and Cloudflare stores it for th
 
 3. Leave the build command empty, keep the deploy command as `npx wrangler deploy`, and deploy once so the Worker exists.
 
-4. Open that Worker, then **Settings**, then **Variables and Secrets**. Add a secret named `GITHUB_TOKEN` and paste the token. This is the value the running Worker reads when the page saves. The token under **Settings**, then **Build** is Cloudflare's own deploy credential, and the Worker cannot use it to commit.
+4. Open that Worker, then **Settings**, then **Variables and Secrets**. Add these runtime variables:
+   - `GITHUB_REPO`: `<your-github-id>/start-fabric`
+   - `GITHUB_BRANCH`: `main` (or the branch you want the editor to read and save)
 
-After the secret is saved, a save from the web app can commit the JSON to `main`. That commit triggers the same Cloudflare deploy as a normal push. When the expiration date arrives, repeat the GitHub step and replace the secret.
+   Add a secret named `GITHUB_TOKEN` and paste the token. The Worker uses these values to read and save files in your fork. Keep them as runtime variables here rather than putting a specific account or branch in `wrangler.jsonc`; that lets the same config work for the original repository and forks. The config's `keep_vars` setting preserves these dashboard variables on later deployments. The token under **Settings**, then **Build** is Cloudflare's own deploy credential, and the Worker cannot use it to commit.
+
+After the variables and secret are saved, a save from the web app can commit the JSON to the configured branch. That commit triggers the same Cloudflare deploy as a normal push. When the expiration date arrives, repeat the GitHub step and replace the secret.
 
 Once setup is done, see [using-the-editor.md](using-the-editor.md) to start editing.
