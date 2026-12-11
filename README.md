@@ -2,6 +2,8 @@
 
 A small, self-contained example for loading a fabric in Artemis or Rubidium. The JSON files, module, and sample models are all included in this repository.
 
+You will need a (free) github account and be logged in to github to get started.
+
 ## Get started
 
 1. **Fork this repository** so you have your own copy with all the example files.
