@@ -22,6 +22,8 @@ The Scene Maker is a web editor for changing the fabric JSON files visually. It 
 2. **Set up the Scene Maker:** follow [editor-setup.md](editor-setup.md) to create a GitHub token, deploy the Worker, and store the token as a secret.
 3. **Start editing:** see [using-the-editor.md](using-the-editor.md) for quickstart steps and a sample save.
 
+<img width="1892" height="883" alt="image" src="https://github.com/user-attachments/assets/3d89014a-17c9-4b93-aca8-650baceb9158" />
+
 ## Adding your own assets
 
 Upload your own 3D models to the [assets](assets) folder of this repository to have them listed in the Scene Maker.
