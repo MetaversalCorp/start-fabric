@@ -1,6 +1,8 @@
 # Using the Scene Maker editor
 
 Quickstart for editing a fabric in the Scene Maker. Set it up first with [editor-setup.md](editor-setup.md).
+<img width="1918" height="1028" alt="image" src="https://github.com/user-attachments/assets/1bdf0944-c979-4da3-91ff-516ebe763d10" />
+
 
 ## Quickstart
 
