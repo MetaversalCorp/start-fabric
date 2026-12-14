@@ -28,8 +28,8 @@ Using SSO (e.g. Google, Apple) produces the smoothest workflow.
 
 <hr>
 
-And import the `your-github-id/start-fabric` fork.
-<img width="702" height="326" alt="AdobeExpressPhotos_c4915128e25340ecb24a26b10fbdebd9_Edited" src="https://github.com/user-attachments/assets/10320c1a-78bf-49b2-ac7e-3b60766e825f" />
+And import the `your-github-id/start-fabric` fork. \
+<img width="50%" height="50%" alt="AdobeExpressPhotos_c4915128e25340ecb24a26b10fbdebd9_Edited" src="https://github.com/user-attachments/assets/10320c1a-78bf-49b2-ac7e-3b60766e825f" />
 
 
 GitHub will ask you to install and authorize the **Cloudflare Workers & Pages** app on your account. Limit it to this repository.
@@ -41,8 +41,9 @@ Leave the build command empty, keep the deploy command as `npx wrangler deploy`,
 4. Open that Worker, then **Settings**, then **Runtime variables and Secrets**. Add these runtime 3 variables:
    - `GITHUB_REPO`: `<your-github-id>/start-fabric`
    - `GITHUB_BRANCH`: `main` (or the branch you want the editor to read and save)
+     
    - `GITHUB_TOKEN` : Add a secret (enable Secret checkbox) named `GITHUB_TOKEN` and paste the token.
-   - <img width="727" height="402" alt="AdobeExpressPhotos_622014eb03ef488088033830ebdae0f1_Edited" src="https://github.com/user-attachments/assets/6c93dd97-a103-489b-a1a6-5b74361b9c97" />
+   <img width="50%" height="50%" alt="AdobeExpressPhotos_622014eb03ef488088033830ebdae0f1_Edited" src="https://github.com/user-attachments/assets/6c93dd97-a103-489b-a1a6-5b74361b9c97" />
 
 <details>
 <summary>More details about the Cloudflare mechanism</summary>
