@@ -1,12 +1,14 @@
 # Using the Scene Maker editor
 
 Quickstart for editing a fabric in the Scene Maker. Set it up first with [editor-setup.md](editor-setup.md).
+
+
 <img width="1918" height="1028" alt="image" src="https://github.com/user-attachments/assets/1bdf0944-c979-4da3-91ff-516ebe763d10" />
 
 
 ## Quickstart
 
-1. **Open the editor.** Go to your deployed Worker's URL (for example `https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev/editor/`).
+1. **Open the editor.** Go to the Scene Maker editor URL (for example `https://<project-name>.<your-github-id>.workers.dev/editor/`).
 2. **Pick a file.** Choose a fabric JSON file such as `02-start.json` from the file list and click **Load**.
 3. **Select an object.** Click it in the 3D view or in the scene tree. Its values appear in the **JSON** and **Properties** panels.
 4. **Edit the scene**
