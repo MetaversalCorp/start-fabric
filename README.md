@@ -12,7 +12,7 @@ You will need a (free) GitHub account and be logged in to GitHub to get started.
 4. **Get the Fabric URL for Artems:**
    - in your fork, open `01-basic.json` or `02-start.json`,
    - click **Raw**, then copy the **Fabric URL** from your web browser's address bar. It will look like\
-     `https://raw.githubusercontent.com/YOUR-USERNAME/start-fabric/main/02-start.json`\
+     `https://raw.githubusercontent.com/YOUR-GITHUB-ID/start-fabric/main/02-start.json`\
      (replace the username and file name with your own).
    - Use the matching URL for whichever example you want to load.
 5. Paste that **Fabric URL** into Artemis or Rubidium to load the example.
