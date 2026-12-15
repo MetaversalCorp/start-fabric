@@ -43,7 +43,8 @@ Leave the build command empty, keep the deploy command as `npx wrangler deploy`,
    - `GITHUB_BRANCH`: `main` (or the branch you want the editor to read and save)
      
    - `GITHUB_TOKEN` : Add a secret (enable Secret checkbox) named `GITHUB_TOKEN` and paste the token.
-   <img width="50%" height="50%" alt="AdobeExpressPhotos_622014eb03ef488088033830ebdae0f1_Edited" src="https://github.com/user-attachments/assets/6c93dd97-a103-489b-a1a6-5b74361b9c97" />
+   <img width="50%" height="50%" alt="image" src="https://github.com/user-attachments/assets/ee927dee-580b-4967-a793-b1457bb1e360" />
+
 
 <details>
 <summary>More details about the Cloudflare mechanism</summary>
